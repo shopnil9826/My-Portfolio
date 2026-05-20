@@ -6,9 +6,8 @@ export const Home = () => {
             <h1 className="text-5xl md:text-7xl font-bold  mb-6 bg-gradient-to-r  from-blue-500 to-cyan-400 bg-clip-text text-transparent leading-right">
                 Hi, I'm Shah Rabbani Chowdhury</h1>
             <p className="text-gray-400 text-lg mb-4 max-w-2xl mx-auto">
-                I’m a passionate Frontend Developer focused on building fast, responsive, and 
-user-friendly web applications using React, JavaScript, and Tailwind CSS. 
-I love writing clean code, creating smooth user experiences, and bringing ideas to life on the web
+           Full Stack Developer with 3+ years of professional experience building scalable and high-performance web applications. Skilled in React.js, Next.js, Node.js, Express.js, PostgreSQL, and MongoDB. Passionate about clean architecture, modern UI/UX, and creating reliable software solutions with real-world impact.
+
     </p>
     <div className="flex justify-center space-x-4">
         <a href="#projects" className="bg-blue-500 text-white px-6 py-3 rounded font-medium transition relative overflow-hidden hover:translate-y-0.5 hover:shadow-[0_0_15px rgba(59,130,246,0.4)]">View Projects</a>

@@ -1,24 +1,68 @@
 export const About = () => {
  
-
 const frontendSkills = [
-  { name: "JavaScript"},
-  { name: "TypeScript" },
-  { name: "React"},
+  { name: "HTML5" },
+  { name: "CSS3" },
+  { name: "JavaScript" },
+  { name: "Type:Script" },
+
+  { name: "React.js" },
   { name: "Next.js" },
-  { name: "Tailwind CSS"},
-  { name: "Framer Motion"},
-  { name: "Git"},
+  { name: "Redux Toolkit" },
+
+  { name: "Tailwind CSS" },
+  { name: "Shadcn UI" },
+  { name: "Framer Motion" },
+  { name: "Lucide React" },
+  { name: "Recharts" },
+
+  { name: "REST API Integration" },
+  { name: "JWT Authentication" },
+  { name: "Responsive Design" },
+  { name: "Cross-Browser Compatibility" },
+  { name: "Frontend Performance Optimization" },
+
+
 ];
 
 const backendSkills = [
-  { name: "Node.js"},
+  { name: "Node.js" },
   { name: "Express.js" },
+  { name: "NestJS" },
+    { name: "WebSockets" },
+  { name: "WebRTC" },
+  { name: "Screen Sharing" },
+  { name: "Real-time Notifications" },
+
+  { name: "Appointment Booking Systems" },
+  { name: "Video Consultation Systems" },
+
+  { name: "PostgreSQL", icon: "fas fa-database" },
   { name: "MongoDB", icon: "fas fa-database" },
-  { name: "SQL", icon: "fas fa-database" },
-    { name: "RESTful APIs" },
+  { name: "Redis", icon: "fas fa-database" },
+
+  { name: "REST APIs" },
+  { name: "Payment Gateway Integration" },
+  { name: "Stripe" },
+  { name: "Multi-role Architecture" },
+  { name: "Backend Performance Optimization" },
+  { name: "Full Stack Web Applications" },
+  { name: "Software Solutions" },
 ];
 
+const toolsAndTechnologies = [
+  { name: "AWS" },
+  { name: "Docker" },
+  { name: "Nginx" },
+  { name: "Git" },
+  { name: "Agile Team Collaboration" },
+];
+
+const programmingLanguages = [
+  { name: "JavaScript" },
+  { name: "TypeScript" },
+  { name: "C" },
+];
 
 return (
 <section id="about" className="min-h-screen flex items-center justify-center py-20">
@@ -29,41 +73,78 @@ return (
         </h2>
         <div className="glass rounded-xl p-8 border-white/10 border hover:-translate-y-1 transition-all ">
             <p className="text-gray-300 mb-6">
-I’m a Frontend Developer passionate about crafting responsive and interactive web experiences using React and modern JavaScript.
-My focus is on clean code, elegant design, and smooth user experience.
-I love learning new technologies and continuously improving my development skills to create high-quality web applications.
+Full Stack Developer experienced in React, Next.js, Node.js, Express, and MongoDB. Skilled in building scalable web apps, REST APIs, and authentication systems. Strong in clean code, performance optimization, and continuous learning.
 </p>
-
 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
-   <h3 className="text-xl font-bold mb-4">Frontend</h3>
-   <div className="flex flex-wrap gap-2">
-    {frontendSkills.map((tech,key) => (
-        <span 
-        key={key}
-        className="bg-blue-500/10 text-blue-500 py-1  px-3 rounded-full  text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
-         {tech.name}
-   
+
+  {/* Frontend */}
+  <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
+    <h3 className="text-xl font-bold mb-4">Frontend</h3>
+
+    <div className="flex flex-wrap gap-2">
+      {frontendSkills.map((tech, key) => (
+        <span
+          key={key}
+          className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition"
+        >
+          {tech.name}
         </span>
-    ))}
-   </div>
+      ))}
     </div>
+  </div>
+
 </div>
 
 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
-   <h3 className="text-xl font-bold mb-4">Backend</h3>
-   <div className="flex flex-wrap gap-2">
-    {backendSkills.map((tech,key) => (
-        <span 
-        key={key}
-        className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full  text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,2246,0.2)] transition">
-         {tech.name}
-   
+
+  {/* Backend */}
+  <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
+    <h3 className="text-xl font-bold mb-4">Backend</h3>
+
+    <div className="flex flex-wrap gap-2">
+      {backendSkills.map((tech, key) => (
+        <span
+          key={key}
+          className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition"
+        >
+          {tech.name}
         </span>
-    ))}
-   </div>
+      ))}
     </div>
+  </div>
+
+  {/* Programming Languages */}
+  <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
+    <h3 className="text-xl font-bold mb-4">Programming Languages</h3>
+
+    <div className="flex flex-wrap gap-2">
+      {programmingLanguages.map((tech, key) => (
+        <span
+          key={key}
+          className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 transition"
+        >
+          {tech.name}
+        </span>
+      ))}
+    </div>
+  </div>
+
+</div>
+
+{/* Tools Section */}
+<div className="mt-6 rounded-xl p-6 hover:-translate-y-1 transition-all">
+  <h3 className="text-xl font-bold mb-4">Tools & Technologies</h3>
+
+  <div className="flex flex-wrap gap-2">
+    {toolsAndTechnologies.map((tech, key) => (
+      <span
+        key={key}
+        className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 transition"
+      >
+        {tech.name}
+      </span>
+    ))}
+  </div>
 </div>
 </div>
  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
@@ -84,8 +165,9 @@ I love learning new technologies and continuously improving my development skill
       <h3 className="text-xl font-bold mb-4">💼Work Experience</h3> 
       <div className="space-y-4 text-gray-300">
         <div>
-             <h4 className="font-bold">Frontend Developer (Self-Employed)</h4> <br />
-    <p className="text-sm text-gray-400 font-semibold">Jan 2024 – Present</p>
+             <h4 className="font-bold">
+full stack developer</h4> <br />
+    <p className="text-sm text-gray-400 font-semibold">(06 Jun, 2023 - Continuing )</p>
     <br />
     <p>
       Developing modern web applications using React, Next.js, and Tailwind CSS. 
