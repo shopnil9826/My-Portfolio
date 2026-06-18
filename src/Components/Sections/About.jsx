@@ -15,9 +15,6 @@ const frontendSkills = [
   { name: "Framer Motion" },
   { name: "Lucide React" },
   { name: "Recharts" },
-
-  { name: "REST API Integration" },
-  { name: "JWT Authentication" },
   { name: "Responsive Design" },
   { name: "Cross-Browser Compatibility" },
   { name: "Frontend Performance Optimization" },
@@ -30,6 +27,8 @@ const backendSkills = [
   { name: "Express.js" },
   { name: "NestJS" },
     { name: "WebSockets" },
+    { name: "REST API Integration" },
+  { name: "JWT Authentication" },
   { name: "WebRTC" },
   { name: "Screen Sharing" },
   { name: "Real-time Notifications" },
@@ -166,12 +165,16 @@ Full Stack Developer experienced in React, Next.js, Node.js, Express, and MongoD
       <div className="space-y-4 text-gray-300">
         <div>
              <h4 className="font-bold">
-full stack developer</h4> <br />
+       LeoTech- full stack developer</h4> <br />
     <p className="text-sm text-gray-400 font-semibold">(06 Jun, 2023 - Continuing )</p>
     <br />
     <p>
-      Developing modern web applications using React, Next.js, and Tailwind CSS. 
-      Focused on writing clean, reusable code and creating responsive UI designs.
+         Developed and maintained full-stack web applications using React and Next.js to build modern, responsive user interfaces.  
+    Built and integrated RESTful APIs using Node.js and Express.js for backend logic and data flow.  
+    Implemented secure authentication using JWT for protected routes and user session management.  
+    Designed and managed MongoDB databases with CRUD operations for efficient data handling.  
+    Deployed and maintained applications on Vercel ensuring fast and reliable performance.  
+    Collaborated using Git for version control and followed structured development practices.
     </p>
         </div>
 
